@@ -1,0 +1,149 @@
+h1 {
+  font-family: "Montserrat", "sans-serif";
+  font-size: 3rem;
+  line-height: 1.5;
+  font-weight: 900;
+}
+
+h2 {
+  font-family: "Montserrat", "sans-serif";
+  font-size: 2.5rem;
+  line-height: 1.5;
+  font-weight: 900;
+}
+
+h3 {
+  font-family: "Montserrat", "sans-serif";
+  font-weight: 900;
+}
+
+p {
+  color: #8f8f8f;
+}
+
+#img {
+  margin-left: 28px;
+  width: 20%;
+  transform: rotate(28deg);
+  position: absolute;
+}
+
+#title {
+  background-color: #ff4c68;
+  color: #ffffff;
+}
+
+#download {
+  margin: 5% 3% 5% 0;
+}
+
+#features {
+  background-color: #fff;
+  padding: 7% 15%;
+  position: relative;
+  /* z-index: 1; */
+}
+
+#random-icon {
+  color: rgb(207, 88, 84);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+#random-icon:hover {
+  color: rgb(228, 26, 26);
+}
+
+#h3-text {
+  font-family: "Montserrat";
+  font-weight: 900;
+  font-size: 2.5rem;
+  line-height: 1.5;
+}
+
+#footer {
+  background-color: #fff;
+  padding: 7% 15%;
+  text-align: center;
+}
+
+#press {
+  background-color: rgb(207, 88, 84);
+  text-align: center;
+  padding: 4% 0;
+}
+
+#pricing {
+  padding: 4% 15% 0;
+  text-align: center;
+}
+
+#cta {
+  background-color: #ff4c68;
+  color: #ffffff;
+  padding: 6% 15% 3%;
+  text-align: center;
+}
+
+.carousel-item {
+  background-color: rgb(207, 88, 84);
+  color: #ffffff;
+  padding: 7% 15%;
+  text-align: center;
+}
+
+.feature {
+  text-align: center;
+  padding: 5%;
+}
+
+.container-fluid {
+  padding: 3% 15% 8%;
+}
+
+.navbar {
+  padding: 0 0 4.8rem;
+}
+
+.navbar-brand {
+  font-family: "Ubuntu";
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.nav-item {
+  padding: 0 18px;
+}
+
+.nav-link {
+  font-family: "Montserrat";
+  font-size: 1.4rem;
+  font-weight: 300;
+}
+
+.testimonial-image {
+  border-radius: 50%;
+  width: 14%;
+  margin: 10px;
+}
+
+.press-logo {
+  width: 15%;
+  margin: 20px 20px 50px;
+}
+
+.footer-icon {
+  padding: 2% 2%;
+}
+
+@media (max-width: 1100px) {
+  #img {
+    width: 44%;
+    transform: rotate(0deg);
+    position: static;
+  }
+
+  #title {
+    text-align: center;
+  }
+}
